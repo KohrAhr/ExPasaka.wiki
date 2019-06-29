@@ -1,6 +1,7 @@
 # Welcome to the ExPasaka wiki!
 
 ## Pasaka -- legacy latvian accounting software
+Not compatible with Windows 10
 
 ---------------------------------
 Pasaka 1998-2015
@@ -13,10 +14,6 @@ Available packages during installation:
 * HTML Help components
 
 Space on disk required: 107 Mbyte
-
--------------
-
-Not compatible with Windows 10
 
 ---------------------------------
 
